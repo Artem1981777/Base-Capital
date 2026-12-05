@@ -11,16 +11,321 @@ export type AgentStats = {
 }
 
 export const stats: AgentStats = {
-	"updatedAt": "2026-12-04T21:20:31.327Z",
-	"tokensScored": 23924,
-	"verdictsIssued": 23924,
-	"safe": 20321,
-	"risky": 1666,
-	"likelyRug": 1937,
-	"ticks": 1340
+	"updatedAt": "2026-12-05T03:18:17.084Z",
+	"tokensScored": 23943,
+	"verdictsIssued": 23943,
+	"safe": 20332,
+	"risky": 1670,
+	"likelyRug": 1941,
+	"ticks": 1341
 }
 
 export const verdicts: AgentVerdict[] = [
+	{
+		"id": "c67f28538713",
+		"ts": "2026-12-05T03:18:12.782Z",
+		"symbol": "WETH",
+		"token": "0x4200000000000000000000000000000000000006",
+		"score": 92,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.84,
+		"flags": [
+			"high_holder_concentration"
+		],
+		"liquidityUsd": 70954345.61,
+		"hash": "c67f28538713fcf72e22bb1d4265ef6b48de7df0609e2898371c93677f4fac15"
+	},
+	{
+		"id": "00640b96dd09",
+		"ts": "2026-12-05T03:18:13.163Z",
+		"symbol": "cbBTC",
+		"token": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+		"score": 74,
+		"rating": "medium",
+		"verdict": "RISKY",
+		"confidence": 0.48,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"owner_not_renounced",
+			"extreme_holder_concentration"
+		],
+		"liquidityUsd": 20730749.11,
+		"hash": "00640b96dd09df5e92eeac615fc6430502ed6135187c154dbf008fb690b3a549"
+	},
+	{
+		"id": "a47a4b31d938",
+		"ts": "2026-12-05T03:18:13.414Z",
+		"symbol": "DEGEN",
+		"token": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed",
+		"score": 84,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.68,
+		"flags": [
+			"mintable",
+			"owner_not_renounced",
+			"high_holder_concentration"
+		],
+		"liquidityUsd": 274268.85,
+		"hash": "a47a4b31d93872472d3c22d83f7e94d0122c9f7efa53c083d0d8899636b54c80"
+	},
+	{
+		"id": "b7682d1f52c2",
+		"ts": "2026-12-05T03:18:13.632Z",
+		"symbol": "AERO",
+		"token": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+		"score": 84,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.68,
+		"flags": [
+			"mintable",
+			"extreme_holder_concentration"
+		],
+		"liquidityUsd": 2425590.92,
+		"hash": "b7682d1f52c2bb546425920bf99b121f9f442f44db679e9b59e1ef6015f01f42"
+	},
+	{
+		"id": "04cb8d9b4d4a",
+		"ts": "2026-12-05T03:18:13.855Z",
+		"symbol": "VIRTUAL",
+		"token": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
+		"score": 40,
+		"rating": "high",
+		"verdict": "RISKY",
+		"confidence": 0.2,
+		"flags": [
+			"hidden_owner",
+			"owner_can_change_balance",
+			"mintable",
+			"elevated_holder_concentration"
+		],
+		"liquidityUsd": 280948.62,
+		"hash": "04cb8d9b4d4a810286fb6dd5e7a4b51a0b1aeb1fd1da4b6536fe0465386905dc"
+	},
+	{
+		"id": "33346096a4a1",
+		"ts": "2026-12-05T03:18:14.068Z",
+		"symbol": "BRETT",
+		"token": "0x532f27101965dd16442E59d40670FaF5eBB142E4",
+		"score": 100,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 1,
+		"flags": [],
+		"liquidityUsd": 632795.1,
+		"hash": "33346096a4a1af79db3c38eab17823d7e64ae823239766c7c9c448f4d32a6e54"
+	},
+	{
+		"id": "0e5842e1ed9d",
+		"ts": "2026-12-05T03:18:14.295Z",
+		"symbol": "USDC",
+		"token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+		"score": 96,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.92,
+		"flags": [
+			"owner_not_renounced"
+		],
+		"liquidityUsd": 84650.58,
+		"hash": "0e5842e1ed9da63bb2581a46a180eda43283d95071f2adce3e1e62b6ac3ebad8"
+	},
+	{
+		"id": "c6d27eeecece",
+		"ts": "2026-12-05T03:18:14.525Z",
+		"symbol": "cbETH",
+		"token": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22",
+		"score": 74,
+		"rating": "medium",
+		"verdict": "RISKY",
+		"confidence": 0.48,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"owner_not_renounced",
+			"extreme_holder_concentration"
+		],
+		"liquidityUsd": 776493.39,
+		"hash": "c6d27eeecece1d3650d84560b9dc0012832b5af418cea629c646735f61db02f6"
+	},
+	{
+		"id": "bbbf6a3564e8",
+		"ts": "2026-12-05T03:18:14.811Z",
+		"symbol": "xdp",
+		"token": "0x07b3D902783c3C12b077508c3B5c00113d1291D0",
+		"score": 78,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.56,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"extreme_holder_concentration"
+		],
+		"liquidityUsd": 609586,
+		"hash": "bbbf6a3564e8a0df45ce7348af0d1c8dd532d0817529c88a43ee4b043bd87be5"
+	},
+	{
+		"id": "8bfc4dff1cdd",
+		"ts": "2026-12-05T03:18:15.028Z",
+		"symbol": "SOL",
+		"token": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82",
+		"score": 74,
+		"rating": "medium",
+		"verdict": "RISKY",
+		"confidence": 0.48,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"owner_not_renounced",
+			"extreme_holder_concentration"
+		],
+		"liquidityUsd": 613543.35,
+		"hash": "8bfc4dff1cdd317ebcd8c23747eab377778a3f93043d28bf7c9108881ce860e9"
+	},
+	{
+		"id": "83e10a59d3a5",
+		"ts": "2026-12-05T03:18:15.277Z",
+		"symbol": "GOOGLc",
+		"token": "0xb2000000000000000000002D0BA3164cc74f58B7",
+		"score": 30,
+		"rating": "high",
+		"verdict": "LIKELY_RUG",
+		"confidence": 0.4,
+		"flags": [
+			"security_check_unavailable",
+			"sim_honeypot"
+		],
+		"liquidityUsd": 1841745.34,
+		"hash": "83e10a59d3a59b55414b6b8bd61dcd90895e9fd462d7435fd4be9542256c2614"
+	},
+	{
+		"id": "7295e1bf501b",
+		"ts": "2026-12-05T03:18:15.473Z",
+		"symbol": "NVDAc",
+		"token": "0xb20000000000000000000078ee7ce2fE4908108C",
+		"score": 20,
+		"rating": "critical",
+		"verdict": "LIKELY_RUG",
+		"confidence": 0.6,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"security_check_unavailable",
+			"sim_honeypot"
+		],
+		"liquidityUsd": 2324433.58,
+		"hash": "7295e1bf501bec545fcc2fa3f595f9badb69bc20c238e88eb4ae7d32118c8d05"
+	},
+	{
+		"id": "13d1a44c69e1",
+		"ts": "2026-12-05T03:18:15.692Z",
+		"symbol": "VVV",
+		"token": "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+		"score": 96,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.92,
+		"flags": [
+			"security_check_unavailable",
+			"owner_not_renounced"
+		],
+		"liquidityUsd": 5801459.77,
+		"hash": "13d1a44c69e121e122c242341ecc1ee220602ef4a61a93c7700af3e46ce8d87b"
+	},
+	{
+		"id": "91c75c05b498",
+		"ts": "2026-12-05T03:18:15.889Z",
+		"symbol": "KTA",
+		"token": "0xc0634090F2Fe6c6d75e61Be2b949464aBB498973",
+		"score": 100,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 1,
+		"flags": [
+			"security_check_unavailable"
+		],
+		"liquidityUsd": 1993643.38,
+		"hash": "91c75c05b498697876f398639b1dbf9bc6f1fdb82c322e0701b9f16749916181"
+	},
+	{
+		"id": "c252ff89601f",
+		"ts": "2026-12-05T03:18:16.212Z",
+		"symbol": "DRB",
+		"token": "0x3ec2156D4c0A9CBdAB4a016633b7BcF6a8d68Ea2",
+		"score": 100,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 1,
+		"flags": [
+			"security_check_unavailable"
+		],
+		"liquidityUsd": 654534.79,
+		"hash": "c252ff89601fd22a5e0e1386cd40cba49498eeab7e252c0d6362363acd96160d"
+	},
+	{
+		"id": "b21b193b26e8",
+		"ts": "2026-12-05T03:18:16.427Z",
+		"symbol": "NOCK",
+		"token": "0x9B5E262cF9bb04869ab40b19AF91D2dc85761722",
+		"score": 26,
+		"rating": "high",
+		"verdict": "LIKELY_RUG",
+		"confidence": 0.48,
+		"flags": [
+			"security_check_unavailable",
+			"owner_not_renounced",
+			"sim_honeypot"
+		],
+		"liquidityUsd": 681801.84,
+		"hash": "b21b193b26e8b921a3695d70d727143bbcc10009f88929a7f7b5efcf2e7983c2"
+	},
+	{
+		"id": "8a85a8ff2368",
+		"ts": "2026-12-05T03:18:16.624Z",
+		"symbol": "MSTRc",
+		"token": "0xb2000000000000000000004884b426556b92883d",
+		"score": 20,
+		"rating": "critical",
+		"verdict": "LIKELY_RUG",
+		"confidence": 0.6,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"security_check_unavailable",
+			"sim_honeypot"
+		],
+		"liquidityUsd": 350997.12,
+		"hash": "8a85a8ff23689f114471e6c8df585e02f903cd5f311aa861dbbc89335eba467b"
+	},
+	{
+		"id": "72c313dcd7e9",
+		"ts": "2026-12-05T03:18:16.863Z",
+		"symbol": "AERO",
+		"token": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+		"score": 90,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 0.8,
+		"flags": [
+			"volume_liquidity_anomaly",
+			"security_check_unavailable"
+		],
+		"liquidityUsd": 938807.45,
+		"hash": "72c313dcd7e9148ca4b6bf9f9d7cffe2dbabfc1fa0359243b6956dd250279912"
+	},
+	{
+		"id": "fe1e2d7b7634",
+		"ts": "2026-12-05T03:18:17.084Z",
+		"symbol": "POD",
+		"token": "0xeD664536023d8E4b1640C394777D34aBAFF1dF8F",
+		"score": 100,
+		"rating": "low",
+		"verdict": "SAFE",
+		"confidence": 1,
+		"flags": [
+			"security_check_unavailable"
+		],
+		"liquidityUsd": 2488105.44,
+		"hash": "fe1e2d7b76347c4de383fce0c82a50d433c7581f1bb1854147526a52b4ee737e"
+	},
 	{
 		"id": "92b329ba2a1c",
 		"ts": "2026-12-04T21:20:26.638Z",
@@ -2902,307 +3207,5 @@ export const verdicts: AgentVerdict[] = [
 		],
 		"liquidityUsd": 3099114.01,
 		"hash": "9c0e8dd1144cc0fa6dc91de7ea0777c02881d7a5faaac25910146e21355fc1c2"
-	},
-	{
-		"id": "cbcfa00645cc",
-		"ts": "2026-11-29T14:58:38.499Z",
-		"symbol": "VIRTUAL",
-		"token": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
-		"score": 40,
-		"rating": "high",
-		"verdict": "RISKY",
-		"confidence": 0.2,
-		"flags": [
-			"hidden_owner",
-			"owner_can_change_balance",
-			"mintable",
-			"elevated_holder_concentration"
-		],
-		"liquidityUsd": 377839.7,
-		"hash": "cbcfa00645cc577c0aa978960f2bf4b494c3a79fa7445fcd05cb59016a269bf3"
-	},
-	{
-		"id": "b9d26c461d4f",
-		"ts": "2026-11-29T14:58:38.750Z",
-		"symbol": "BRETT",
-		"token": "0x532f27101965dd16442E59d40670FaF5eBB142E4",
-		"score": 100,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 1,
-		"flags": [],
-		"liquidityUsd": 760395.28,
-		"hash": "b9d26c461d4ffd27cce849ccb0a56e8149c48518302ab6ee450c8f6755ef512b"
-	},
-	{
-		"id": "b29067713fae",
-		"ts": "2026-11-29T14:58:38.994Z",
-		"symbol": "USDC",
-		"token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-		"score": 86,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.72,
-		"flags": [
-			"volume_liquidity_anomaly",
-			"owner_not_renounced"
-		],
-		"liquidityUsd": 1901308.22,
-		"hash": "b29067713faed58348866e6eee040bc9216a3e5bfff18e998d05efe919299d81"
-	},
-	{
-		"id": "4006fb80124d",
-		"ts": "2026-11-29T14:58:39.239Z",
-		"symbol": "cbETH",
-		"token": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22",
-		"score": 84,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.68,
-		"flags": [
-			"owner_not_renounced",
-			"extreme_holder_concentration"
-		],
-		"liquidityUsd": 1431929.97,
-		"hash": "4006fb80124d4d265307b05aeafd489de4f57bb722754b0155f76505b862f48e"
-	},
-	{
-		"id": "566e6f7289c6",
-		"ts": "2026-11-29T14:58:39.506Z",
-		"symbol": "ELSA",
-		"token": "0x29cC30f9D113B356Ce408667aa6433589CeCBDcA",
-		"score": 78,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.56,
-		"flags": [
-			"volume_liquidity_anomaly",
-			"extreme_holder_concentration"
-		],
-		"liquidityUsd": 641457.73,
-		"hash": "566e6f7289c6fd1e52cd7a738410057a4fdcc35bec66d9c315d683b1eabdfdd8"
-	},
-	{
-		"id": "8a6e52aa5e02",
-		"ts": "2026-11-29T14:58:39.757Z",
-		"symbol": "VVV",
-		"token": "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
-		"score": 84,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.68,
-		"flags": [
-			"mintable",
-			"owner_not_renounced",
-			"high_holder_concentration"
-		],
-		"liquidityUsd": 6980851.78,
-		"hash": "8a6e52aa5e02387a7d658bee680fda43e88f80ad9c0f671faa19e92049721495"
-	},
-	{
-		"id": "c2da06697cfb",
-		"ts": "2026-11-29T14:58:39.985Z",
-		"symbol": "SOGNI",
-		"token": "0xE014d2A4da6E450f21b5050120D291e63c8940FD",
-		"score": 100,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 1,
-		"flags": [
-			"security_check_unavailable"
-		],
-		"liquidityUsd": 539542.44,
-		"hash": "c2da06697cfb5984c929d487ad6fc081c9d5ebafcbf9e2cf45c6972f70aeca1c"
-	},
-	{
-		"id": "52fd08346eb8",
-		"ts": "2026-11-29T14:58:40.212Z",
-		"symbol": "NVDAc",
-		"token": "0xb20000000000000000000078ee7ce2fE4908108C",
-		"score": 20,
-		"rating": "critical",
-		"verdict": "LIKELY_RUG",
-		"confidence": 0.6,
-		"flags": [
-			"volume_liquidity_anomaly",
-			"security_check_unavailable",
-			"sim_honeypot"
-		],
-		"liquidityUsd": 1901081.32,
-		"hash": "52fd08346eb8ffd7266e9d9f07cd9eb50796bd1ea2964260a92acfc7d6d97351"
-	},
-	{
-		"id": "0d3fbe98f3f8",
-		"ts": "2026-11-29T14:58:40.440Z",
-		"symbol": "VELVET",
-		"token": "0xbF927b841994731C573BDF09ceB0c6B0Aa887cDd",
-		"score": 96,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.92,
-		"flags": [
-			"security_check_unavailable",
-			"owner_not_renounced"
-		],
-		"liquidityUsd": 1289349.78,
-		"hash": "0d3fbe98f3f8ed0a8e585414f83a93a4b738367b260a3b1f81e12fb8b9ad0b02"
-	},
-	{
-		"id": "91b3e0d862bc",
-		"ts": "2026-11-29T14:58:40.676Z",
-		"symbol": "SOL",
-		"token": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82",
-		"score": 100,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 1,
-		"flags": [
-			"security_check_unavailable"
-		],
-		"liquidityUsd": 700065.87,
-		"hash": "91b3e0d862bc6b165edf11725adf1925704863863765bf4dd31cef15bacf7cc9"
-	},
-	{
-		"id": "d90069b9f6e5",
-		"ts": "2026-11-29T14:58:40.906Z",
-		"symbol": "xdp",
-		"token": "0x07b3D902783c3C12b077508c3B5c00113d1291D0",
-		"score": 100,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 1,
-		"flags": [
-			"security_check_unavailable"
-		],
-		"liquidityUsd": 669951.55,
-		"hash": "d90069b9f6e5bbca9d7d3c8cb3ab09cc0f5ac127ba147c768af006338001e2aa"
-	},
-	{
-		"id": "0f2948214392",
-		"ts": "2026-11-29T14:58:41.133Z",
-		"symbol": "Surplus",
-		"token": "0xC52aeDec3374422d7510E294cfAa90799595CBa3",
-		"score": 96,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.92,
-		"flags": [
-			"security_check_unavailable",
-			"owner_not_renounced"
-		],
-		"liquidityUsd": 1100864.6,
-		"hash": "0f2948214392db6bfaa1677f1f2c85bb0d59a97660093ac81b5b0955fe2cc944"
-	},
-	{
-		"id": "95ee5738ce36",
-		"ts": "2026-11-29T14:58:41.361Z",
-		"symbol": "AERO",
-		"token": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
-		"score": 100,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 1,
-		"flags": [
-			"security_check_unavailable"
-		],
-		"liquidityUsd": 4491269.76,
-		"hash": "95ee5738ce36cd5ffd978016a4a4546e7ea557dfdf572ae47b1e5d68bd017043"
-	},
-	{
-		"id": "753f90245375",
-		"ts": "2026-11-29T14:58:41.596Z",
-		"symbol": "TIBBIR",
-		"token": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
-		"score": 96,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.92,
-		"flags": [
-			"security_check_unavailable",
-			"owner_not_renounced"
-		],
-		"liquidityUsd": 1767573.71,
-		"hash": "753f90245375c0e0f9c709682ee32ca0a477053eb3706da60afbaed58690a9dc"
-	},
-	{
-		"id": "195c1fda4e22",
-		"ts": "2026-11-29T14:58:41.823Z",
-		"symbol": "ICNT",
-		"token": "0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d",
-		"score": 30,
-		"rating": "high",
-		"verdict": "LIKELY_RUG",
-		"confidence": 0.4,
-		"flags": [
-			"security_check_unavailable",
-			"sim_honeypot"
-		],
-		"liquidityUsd": 129510.86,
-		"hash": "195c1fda4e221a50fd2684d8fd0f97ee444ea5cbb3ae9c93ee140e1a49137110"
-	},
-	{
-		"id": "4b6116d3067d",
-		"ts": "2026-11-29T14:58:42.052Z",
-		"symbol": "NOCK",
-		"token": "0x9B5E262cF9bb04869ab40b19AF91D2dc85761722",
-		"score": 26,
-		"rating": "high",
-		"verdict": "LIKELY_RUG",
-		"confidence": 0.48,
-		"flags": [
-			"security_check_unavailable",
-			"owner_not_renounced",
-			"sim_honeypot"
-		],
-		"liquidityUsd": 776660.89,
-		"hash": "4b6116d3067d856f332707d5a30f769485722dadbf5e73f0adbf9f74c348cbd9"
-	},
-	{
-		"id": "367aa1e0de9c",
-		"ts": "2026-11-29T05:24:56.008Z",
-		"symbol": "WETH",
-		"token": "0x4200000000000000000000000000000000000006",
-		"score": 92,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.84,
-		"flags": [
-			"high_holder_concentration"
-		],
-		"liquidityUsd": 94106234.58,
-		"hash": "367aa1e0de9c197b24ee2ebe96172295479834cb4b03e02cb3b8e9616208b603"
-	},
-	{
-		"id": "0f5e95766429",
-		"ts": "2026-11-29T05:24:56.508Z",
-		"symbol": "cbBTC",
-		"token": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
-		"score": 84,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.68,
-		"flags": [
-			"owner_not_renounced",
-			"extreme_holder_concentration"
-		],
-		"liquidityUsd": 28099374.39,
-		"hash": "0f5e957664291e2b558bbe2ccfd71f67dce9e281fbd48683ee6ef85de6c4429d"
-	},
-	{
-		"id": "94c45013c55e",
-		"ts": "2026-11-29T05:24:56.991Z",
-		"symbol": "DEGEN",
-		"token": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed",
-		"score": 84,
-		"rating": "low",
-		"verdict": "SAFE",
-		"confidence": 0.68,
-		"flags": [
-			"mintable",
-			"owner_not_renounced",
-			"high_holder_concentration"
-		],
-		"liquidityUsd": 336134.56,
-		"hash": "94c45013c55e2ff6fe69e189a089fe7cd8b5400a25ffdbe0dd5456b5f108700f"
 	}
 ]
